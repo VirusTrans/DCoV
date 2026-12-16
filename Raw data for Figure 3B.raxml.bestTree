@@ -1,0 +1,219 @@
+#NEXUS
+begin taxa;
+	dimensions ntax=117;
+	taxlabels
+	'ADCoV/Sparrow/HAUSP1'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP1-18'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP1-19'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP1-20'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP1-22'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP12'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP16'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP18'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP4'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP5'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP6'[&!color=#008000]
+	'ADCoV/Sparrow/HAUSP_BJ418-8'[&!color=#008000]
+	'ADCoV/Sparrow/HAUWD412'[&!color=#008000]
+	'ADCoV/Whooper_swan/HAUWD346'[&!color=#008000]
+	'AY851295.1_IBV_Mass_41'
+	'DQ811785.1_TGEV_Miller_M6'
+	'EF584908.1_Asian_leopard_cat_CoV_Guangxi/F230/2006'
+	'FJ376620.1_Bulbul_CoV_HKU11-796'
+	'FJ376621.1_Thrush_CoV_HKU12-600'
+	'KJ584360.1_Porcine_DCoV_HKU15_MN3092'[&!color=#ff00ff]
+	'KR265853.1_Porcine_DCoV_USA/Minnesota/2013'[&!color=#ff00ff]
+	'KX361345.1_Porcine_DCoV/Thailand/NT1/2015'[&!color=#ff00ff]
+	'KX834351.1_Porcine_DCoV/Vietnam/HaNoi6/2015'[&!color=#ff00ff]
+	'LC216915.1_Porcine_DCoV_HKU15'[&!color=#ff00ff]
+	'LC364342.1_Falcon_CoV_UAE-HKU27_988F'
+	'LC364343.1_Houbara_CoV_UAE-HKU28_285F'
+	'LC364344.1_Pigeon_CoV_UAE-HKU29_271F'
+	'LC364345.1_Quail_CoV_UAE-HKU30_411F'
+	'LC364346.1_Quail_CoV_UAE-HKU30_1101F'
+	'LT906620.1_PEDV_CV777'
+	'MG812375.1_Sparrow_DCoV_ISU690-4'
+	'MG812376.1_Sparrow_DCoV_ISU690-7'
+	'MG812377.1_Sparrow_DCoV_ISU42824'
+	'MG812378.1_Sparrow_DCoV_ISU73347'
+	'MH532440.1_Quail_DCoV_G032/2015'
+	'MT138104.1_MAG_DCoV_sp._brb027cor1'
+	'MT138105.1_MAG_DCoV_sp._brb028cor1'
+	'MT138106.1_MAG_DCoV_sp._dut148cor1'
+	'MT138107.1_MAG_DCoV_sp._lrf178cor1'
+	'MT138108.1_MAG_DCoV_sp._rub035cor1'
+	'MT138109.1_MAG_DCoV_sp._thr147cor1'
+	'MT993565.1_MAG_Shorebird_DCoV_MW01_1o'
+	'MW345814.1_DCoV_HNU1-1'
+	'MW345816.1_DCoV_HNU3'
+	'MW349841.1_DCoV_HNU2'
+	'MW685622.1_PDCoV/Haiti/Human/0081-4/2014'[&!color=#ff00ff]
+	'MW685623.1_PDCoV/Haiti/Human/0256-1/2015'[&!color=#ff00ff]
+	'MW685624.1_PDCoV/Haiti/Human/0329-4/2015'[&!color=#ff00ff]
+	'MZ388474.1_Porcine_DCoV_CH/GX/2081/2018'[&!color=#ff00ff]
+	'NC_011547.1_Bulbul_CoV_HKU11-934'
+	'NC_011550.1_Munia_CoV_HKU13-3514'
+	'NC_016991.1_White-eye_CoV_HKU16'
+	'NC_016992.1_Sparrow_CoV_HKU17'
+	'NC_016993.1_Magpie-robin_CoV_HKU18'
+	'NC_016994.1_Night-heron_CoV_HKU19'
+	'NC_016996.1_Common_moorhen_CoV_HKU21'
+	'NC_045512.2_SARS-CoV-2_Wuhan-Hu-1'
+	'OL311150.1_DCoV_sp._HNU4-1'
+	'OL311151.1_DCoV_sp._HNU4-2'
+	'OL311152.1_DCoV_sp._HNU4-3'
+	'OQ102159.1_DCoV_sp._BIME-WS38'
+	'OQ107245.1_DCoV_sp._BIME-WS31'
+	'OR208630.1_Chinese_pond_heron_CoV_XN11'
+	'PP397109.1_DCoV_sp._A/black-headed_gull/Qinghai/2021'
+	'PP845471.1_MAG__Bird_AvEg-DCoV/SH21-SH11'
+	'PP845472.1_MAG__Bird_AvEg-DCoV/SH21-SH12'
+	'PP845473.1_MAG__Bird_AvEg-DCoV/SH21-SH92'
+	'PP845474.1_MAG__Bird_AvEg-DCoV/SH22-SH253'
+	'PP845475.1_MAG__Bird_AvBi-DCoV/SH22-SH252'
+	'PP845476.1_MAG__Bird_AvNn-DCoV/SH22-SH300'
+	'PP845477.1_MAG__Bird_AvPs-DCoV/SH21-SH91'
+	'PP845478.1_MAG__Bird_AvAi-DCoV/SH21-SH94'
+	'PP845479.1_MAG__Bird_AvCt-DCoV/SH21-SH97'
+	'PP845480.1_MAG__Bird_AvCt-DCoV/SH21-SH98'
+	'PP845481.1_MAG__Bird_AvCt-DCoV/SH22-SH240'
+	'PP845482.1_MAG__Bird_AvCt-DCoV/SH22-SH241A'
+	'PP845483.1_MAG__Bird_AvCt-DCoV/SH22-SH301'
+	'PP845484.1_MAG__Bird_AvCt-DCoV/SH22-SH244A'
+	'PP845485.1_MAG__Bird_AvCt-DCoV/SH22-SH236'
+	'PP845486.1_MAG__Bird_AvCt-DCoV/SH22-SH246'
+	'PP845487.1_MAG__Bird_AvCt-DCoV/SH22-SH237'
+	'PP845488.1_MAG__Bird_AvCt-DCoV/SH22-SH238'
+	'PP845489.1_MAG__Bird_AvCt-DCoV/SH22-SH239'
+	'PP845490.1_MAG__Bird_AvCt-DCoV/SH22-SH241B'
+	'PP845491.1_MAG__Bird_AvCt-DCoV/SH22-SH242'
+	'PP845492.1_MAG__Bird_AvCt-DCoV/SH22-SH245'
+	'PP845493.1_MAG__Bird_AvCt-DCoV/SH22-SH247'
+	'PP845494.1_MAG__Bird_AvCt-DCoV/SH22-SH248'
+	'PP845495.1_MAG__Bird_AvCt-DCoV/SH22-SH243'
+	'PP845496.1_MAG__Bird_AvCt-DCoV/SH22-SH244B'
+	'PP845497.1_MAG__Bird_AvCs-DCoV/SH22-SH221'
+	'PP845498.1_MAG__Bird_AvCa-DCoV/SH22-SH234'
+	'PP845499.1_MAG__Bird_AvCr-DCoV/SH22-SH235'
+	'PP845500.1_MAG__Bird_AvCl-DCoV/SH22-SH304'
+	'PQ351810.1_MAG_DCoV_sp./L._dominicanus/Antartica/Fiocruz-F1596/2023'
+	'PQ584606.1_Quail_DCoV_DCov56/18'
+	'PQ584607.1_Quail_DCoV_DCov70/18'
+	'PQ584608.1_Quail_DCoV_DCov628/15'
+	'PQ594372.1_Porcine_DCoV_CHN-HuBJZ-2023'[&!color=#ff00ff]
+	'PQ594374.1_Porcine_DCoV_CHN-HuNYZ-2022'[&!color=#ff00ff]
+	'PQ669761.1_Porcine_DCoV_pDGD-11/23/9/GD'[&!color=#ff00ff]
+	'PQ669764.1_Porcine_DCoV_pDHN-3/23/8/HN'[&!color=#ff00ff]
+	'PQ669765.1_Porcine_DCoV_pDGX-1/23/7/GX'[&!color=#ff00ff]
+	'PQ821723.1_DCoV_sp._MP22-1474'
+	'PV544238.1_Bulbul_CoV_HKU11_GD2411'
+	'PV691851.1_Sparrow_DCoV_SF-3'
+	'PV935252.1_Sparrow_DCoV_SF-184'
+	'PX095947.1_MAG_DCoV_sp._DL/G.himalayensis/BJ/2023'
+	'PX204799.1_Eurasian_tree_sparrow_DCoV_DCoV73/2020'
+	'PX204800.1_Eurasian_tree_sparrow_DCoV_DCoV78/2020'
+	'PX204801.1_Eurasian_tree_sparrow_DCoV_DCoV84/2020'
+	'PX204802.1_Eurasian_tree_sparrow_DCoV_DCoV85/2020'
+	'PZ113108.1_DCoV_sp._DLU4/2024/13'
+	'PZ113109.1_DCoV_sp._DLU5/2023/11'
+	'PZ113110.1_DCoV_sp._DLU6/2023/11'
+	'PZ113111.1_DCoV_sp._DLU7/2023/11'
+	'PZ113112.1_DCoV_sp._DLU8/2023/12'
+;
+end;
+
+begin trees;
+	tree tree_1 = [&R] (((('PP845476.1_MAG__Bird_AvNn-DCoV/SH22-SH300':0.140627,('OR208630.1_Chinese_pond_heron_CoV_XN11':0.029012,'NC_016994.1_Night-heron_CoV_HKU19':0.023639):0.073857):0.11441,('PQ821723.1_DCoV_sp._MP22-1474':0.507184,(((('NC_016996.1_Common_moorhen_CoV_HKU21':0.8103,((((('ADCoV/Sparrow/HAUSP5':1.0E-6,'ADCoV/Sparrow/HAUSP4':8.99E-4):5.8E-4,'ADCoV/Sparrow/HAUSP6':3.18E-4):0.053218,'ADCoV/Sparrow/HAUSP_BJ418-8':0.063411):0.45646,('MW349841.1_DCoV_HNU2':0.330531,'NC_016991.1_White-eye_CoV_HKU16':0.393476):0.203293):0.062416,(((((('ADCoV/Sparrow/HAUSP18':0.001286,'ADCoV/Sparrow/HAUSP12':8.18E-4):0.036161,('OQ102159.1_DCoV_sp._BIME-WS38':1.0E-6,'OQ107245.1_DCoV_sp._BIME-WS31':1.0E-6):0.039819):0.110919,(('EF584908.1_Asian_leopard_cat_CoV_Guangxi/F230/2006':0.003911,(('KX361345.1_Porcine_DCoV/Thailand/NT1/2015':0.020364,'KX834351.1_Porcine_DCoV/Vietnam/HaNoi6/2015':0.017978):0.011312,(((('PQ594372.1_Porcine_DCoV_CHN-HuBJZ-2023':0.001211,'PQ594374.1_Porcine_DCoV_CHN-HuNYZ-2022':5.96E-4):0.016184,('LC216915.1_Porcine_DCoV_HKU15':0.004686,'MZ388474.1_Porcine_DCoV_CH/GX/2081/2018':0.010157):0.003255):0.001974,(('MW685624.1_PDCoV/Haiti/Human/0329-4/2015':1.0E-6,'MW685622.1_PDCoV/Haiti/Human/0081-4/2014':0.001203):0.010376,('MW685623.1_PDCoV/Haiti/Human/0256-1/2015':0.001508,('KR265853.1_Porcine_DCoV_USA/Minnesota/2013':0.001594,'KJ584360.1_Porcine_DCoV_HKU15_MN3092':1.0E-6):0.002015):0.004019):0.002264):0.002785,(('PQ669764.1_Porcine_DCoV_pDHN-3/23/8/HN':0.001112,'PQ669765.1_Porcine_DCoV_pDGX-1/23/7/GX':0.014189):0.005438,'PQ669761.1_Porcine_DCoV_pDGD-11/23/9/GD':0.012729):0.006041):0.004804):0.007011):0.156907,('ADCoV/Sparrow/HAUWD412':1.0E-6,'ADCoV/Whooper_swan/HAUWD346':1.0E-6):0.083536):0.053242):0.099179,((('PV935252.1_Sparrow_DCoV_SF-184':0.062819,'MG812377.1_Sparrow_DCoV_ISU42824':0.059601):0.068308,'MG812378.1_Sparrow_DCoV_ISU73347':0.081132):0.064728,((('MG812375.1_Sparrow_DCoV_ISU690-4':1.0E-6,'MG812376.1_Sparrow_DCoV_ISU690-7':2.98E-4):0.026881,'PV691851.1_Sparrow_DCoV_SF-3':0.029868):0.056174,(('PQ584608.1_Quail_DCoV_DCov628/15':0.026477,('PQ584606.1_Quail_DCoV_DCov56/18':0.009965,'PQ584607.1_Quail_DCoV_DCov70/18':0.012097):0.021635):0.058103,(('LC364346.1_Quail_CoV_UAE-HKU30_1101F':0.006053,'LC364345.1_Quail_CoV_UAE-HKU30_411F':0.003823):0.06116,'MH532440.1_Quail_DCoV_G032/2015':0.098738):0.031108):0.150855):0.167864):0.082344):0.060729,'NC_011550.1_Munia_CoV_HKU13-3514':0.380804):0.052985,('MW345816.1_DCoV_HNU3':0.322832,(('NC_011547.1_Bulbul_CoV_HKU11-934':0.038335,'FJ376620.1_Bulbul_CoV_HKU11-796':0.010465):0.028501,'PV544238.1_Bulbul_CoV_HKU11_GD2411':0.026203):0.374097):0.06706):0.156813):0.347843):0.138011,((('MT138106.1_MAG_DCoV_sp._dut148cor1':0.00712,'MT138109.1_MAG_DCoV_sp._thr147cor1':0.002787):0.108673,('FJ376621.1_Thrush_CoV_HKU12-600':0.020765,('MT138105.1_MAG_DCoV_sp._brb028cor1':3.15E-4,'MW345814.1_DCoV_HNU1-1':5.66E-4):0.055096):0.055098):0.152419,('ADCoV/Sparrow/HAUSP16':0.097671,(((('PX204801.1_Eurasian_tree_sparrow_DCoV_DCoV84/2020':1.0E-6,'PX204802.1_Eurasian_tree_sparrow_DCoV_DCoV85/2020':1.0E-6):8.49E-4,('PX204800.1_Eurasian_tree_sparrow_DCoV_DCoV78/2020':1.0E-6,'PX204799.1_Eurasian_tree_sparrow_DCoV_DCoV73/2020':5.67E-4):1.0E-6):0.168357,'ADCoV/Sparrow/HAUSP1-19':0.105486):0.04505,'ADCoV/Sparrow/HAUSP1':0.101223):0.027755):0.168424):0.628418):0.19965,(('NC_045512.2_SARS-CoV-2_Wuhan-Hu-1':3.519135,'AY851295.1_IBV_Mass_41':2.30965):0.915627,('LT906620.1_PEDV_CV777':0.882956,'DQ811785.1_TGEV_Miller_M6':0.905051):0.2522):0.107806):0.106642,((('NC_016993.1_Magpie-robin_CoV_HKU18':0.375755,((('MT138104.1_MAG_DCoV_sp._brb027cor1':0.019313,'MT138108.1_MAG_DCoV_sp._rub035cor1':0.019702):0.200187,'MT138107.1_MAG_DCoV_sp._lrf178cor1':0.260764):0.271788,(((((('PP845494.1_MAG__Bird_AvCt-DCoV/SH22-SH248':1.0E-6,(((('PP845489.1_MAG__Bird_AvCt-DCoV/SH22-SH239':1.0E-6,'PP845485.1_MAG__Bird_AvCt-DCoV/SH22-SH236':2.92E-4):1.0E-6,('PP845487.1_MAG__Bird_AvCt-DCoV/SH22-SH237':1.0E-6,(('PP845495.1_MAG__Bird_AvCt-DCoV/SH22-SH243':1.0E-6,('PP845488.1_MAG__Bird_AvCt-DCoV/SH22-SH238':1.0E-6,'PP845486.1_MAG__Bird_AvCt-DCoV/SH22-SH246':1.0E-6):1.0E-6):1.0E-6,('PP845490.1_MAG__Bird_AvCt-DCoV/SH22-SH241B':1.0E-6,'PP845491.1_MAG__Bird_AvCt-DCoV/SH22-SH242':1.0E-6):1.0E-6):1.0E-6):1.0E-6):1.0E-6,'PP845493.1_MAG__Bird_AvCt-DCoV/SH22-SH247':1.0E-6):1.0E-6,'PP845492.1_MAG__Bird_AvCt-DCoV/SH22-SH245':1.0E-6):1.0E-6):1.0E-6,'PP845496.1_MAG__Bird_AvCt-DCoV/SH22-SH244B':1.0E-6):0.256296,((('PP845480.1_MAG__Bird_AvCt-DCoV/SH21-SH98':1.0E-6,'PP845479.1_MAG__Bird_AvCt-DCoV/SH21-SH97':1.0E-6):0.010888,('PP845483.1_MAG__Bird_AvCt-DCoV/SH22-SH301':0.002591,('PP845481.1_MAG__Bird_AvCt-DCoV/SH22-SH240':1.0E-6,('PP845482.1_MAG__Bird_AvCt-DCoV/SH22-SH241A':1.0E-6,'PP845484.1_MAG__Bird_AvCt-DCoV/SH22-SH244A':2.93E-4):1.0E-6):0.007206):0.009938):0.068044,'PP845497.1_MAG__Bird_AvCs-DCoV/SH22-SH221':0.106541):0.203643):0.066787,'PP845477.1_MAG__Bird_AvPs-DCoV/SH21-SH91':0.374992):0.030676,('PP845478.1_MAG__Bird_AvAi-DCoV/SH21-SH94':0.016179,'MT993565.1_MAG_Shorebird_DCoV_MW01_1o':0.019763):0.232274):0.060926,((('PP845500.1_MAG__Bird_AvCl-DCoV/SH22-SH304':0.047912,(('LC364343.1_Houbara_CoV_UAE-HKU28_285F':5.38E-4,'LC364344.1_Pigeon_CoV_UAE-HKU29_271F':3.42E-4):0.026275,('LC364342.1_Falcon_CoV_UAE-HKU27_988F':0.052741,((('PZ113111.1_DCoV_sp._DLU7/2023/11':0.001721,('PZ113109.1_DCoV_sp._DLU5/2023/11':1.0E-6,'PZ113110.1_DCoV_sp._DLU6/2023/11':1.0E-6):0.005972):0.035321,(('OL311151.1_DCoV_sp._HNU4-2':1.0E-6,'OL311150.1_DCoV_sp._HNU4-1':1.0E-6):3.42E-4,'OL311152.1_DCoV_sp._HNU4-3':0.001708):0.015297):0.008993,('PZ113112.1_DCoV_sp._DLU8/2023/12':0.030428,'PP397109.1_DCoV_sp._A/black-headed_gull/Qinghai/2021':0.02243):0.015821):0.015186):0.009442):0.024406):0.090734,('PZ113108.1_DCoV_sp._DLU4/2024/13':0.064142,'PQ351810.1_MAG_DCoV_sp./L._dominicanus/Antartica/Fiocruz-F1596/2023':0.091597):0.073416):0.059948,('PP845498.1_MAG__Bird_AvCa-DCoV/SH22-SH234':1.0E-6,'PP845499.1_MAG__Bird_AvCr-DCoV/SH22-SH235':1.0E-6):0.17084):0.154991):0.082374):0.062384):0.066358,((('ADCoV/Sparrow/HAUSP1-20':0.020344,'ADCoV/Sparrow/HAUSP1-22':0.033857):0.024452,'ADCoV/Sparrow/HAUSP1-18':0.04909):0.048618,'NC_016992.1_Sparrow_CoV_HKU17':0.043326):0.325699):0.10509,'PX095947.1_MAG_DCoV_sp._DL/G.himalayensis/BJ/2023':0.539816):0.206608):0.559178):0.308745):0.173475,('PP845473.1_MAG__Bird_AvEg-DCoV/SH21-SH92':0.058468,'PP845474.1_MAG__Bird_AvEg-DCoV/SH22-SH253':0.054109):0.015659):0.012052,('PP845471.1_MAG__Bird_AvEg-DCoV/SH21-SH11':0.002485,'PP845472.1_MAG__Bird_AvEg-DCoV/SH21-SH12':0.003696):0.033285,'PP845475.1_MAG__Bird_AvBi-DCoV/SH22-SH252':0.055663);
+end;
+
+begin figtree;
+	set appearance.backgroundColorAttribute="Default";
+	set appearance.backgroundColour=#ffffff;
+	set appearance.branchColorAttribute="User selection";
+	set appearance.branchColorGradient=false;
+	set appearance.branchLineWidth=1.0;
+	set appearance.branchMinLineWidth=0.0;
+	set appearance.branchWidthAttribute="Fixed";
+	set appearance.foregroundColour=#000000;
+	set appearance.hilightingGradient=false;
+	set appearance.selectionColour=#2d3680;
+	set branchLabels.colorAttribute="User selection";
+	set branchLabels.displayAttribute="Branch times";
+	set branchLabels.fontName="sansserif";
+	set branchLabels.fontSize=8;
+	set branchLabels.fontStyle=0;
+	set branchLabels.isShown=false;
+	set branchLabels.significantDigits=4;
+	set layout.expansion=386;
+	set layout.layoutType="RECTILINEAR";
+	set layout.zoom=0;
+	set legend.attribute=null;
+	set legend.fontSize=10.0;
+	set legend.isShown=false;
+	set legend.significantDigits=4;
+	set nodeBars.barWidth=4.0;
+	set nodeBars.displayAttribute=null;
+	set nodeBars.isShown=false;
+	set nodeLabels.colorAttribute="User selection";
+	set nodeLabels.displayAttribute="Node ages";
+	set nodeLabels.fontName="sansserif";
+	set nodeLabels.fontSize=8;
+	set nodeLabels.fontStyle=0;
+	set nodeLabels.isShown=false;
+	set nodeLabels.significantDigits=4;
+	set nodeShapeExternal.colourAttribute="User selection";
+	set nodeShapeExternal.isShown=false;
+	set nodeShapeExternal.minSize=10.0;
+	set nodeShapeExternal.scaleType=Width;
+	set nodeShapeExternal.shapeType=Circle;
+	set nodeShapeExternal.size=4.0;
+	set nodeShapeExternal.sizeAttribute="Fixed";
+	set nodeShapeInternal.colourAttribute="User selection";
+	set nodeShapeInternal.isShown=false;
+	set nodeShapeInternal.minSize=10.0;
+	set nodeShapeInternal.scaleType=Width;
+	set nodeShapeInternal.shapeType=Circle;
+	set nodeShapeInternal.size=4.0;
+	set nodeShapeInternal.sizeAttribute="Fixed";
+	set polarLayout.alignTipLabels=false;
+	set polarLayout.angularRange=0;
+	set polarLayout.rootAngle=0;
+	set polarLayout.rootLength=100;
+	set polarLayout.showRoot=true;
+	set radialLayout.spread=0.0;
+	set rectilinearLayout.alignTipLabels=false;
+	set rectilinearLayout.curvature=0;
+	set rectilinearLayout.rootLength=100;
+	set scale.offsetAge=0.0;
+	set scale.rootAge=1.0;
+	set scale.scaleFactor=1.0;
+	set scale.scaleRoot=false;
+	set scaleAxis.automaticScale=true;
+	set scaleAxis.fontSize=8.0;
+	set scaleAxis.isShown=false;
+	set scaleAxis.lineWidth=1.0;
+	set scaleAxis.majorTicks=1.0;
+	set scaleAxis.minorTicks=0.5;
+	set scaleAxis.origin=0.0;
+	set scaleAxis.reverseAxis=false;
+	set scaleAxis.showGrid=true;
+	set scaleBar.automaticScale=true;
+	set scaleBar.fontSize=10.0;
+	set scaleBar.isShown=true;
+	set scaleBar.lineWidth=1.0;
+	set scaleBar.scaleRange=0.0;
+	set tipLabels.colorAttribute="User selection";
+	set tipLabels.displayAttribute="Names";
+	set tipLabels.fontName="Times New Roman";
+	set tipLabels.fontSize=10;
+	set tipLabels.fontStyle=0;
+	set tipLabels.isShown=true;
+	set tipLabels.significantDigits=4;
+	set trees.order=true;
+	set trees.orderType="increasing";
+	set trees.rooting=true;
+	set trees.rootingType="Midpoint";
+	set trees.transform=false;
+	set trees.transformType="cladogram";
+end;
+
